@@ -22,6 +22,7 @@ const NAV_LINKS = [
   { href: "/molecules", label: "3D Molecules" },
   { href: "/periodic", label: "Periodic Table", aliases: ["/periodic-table"] },
   { href: "/reactions", label: "Reactions" },
+  { href: "/concepts", label: "Concept Lab" },
   { href: "/quizzes", label: "Quizzes", studentOnly: true },
   { href: "/dashboard", label: "Dashboard", studentOnly: true },
   { href: "/news", label: "News" }
@@ -79,7 +80,7 @@ export function Navigation() {
                 href={item.href}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "whitespace-nowrap rounded-full px-2.5 py-1.5 text-sm font-medium transition-colors lg:px-3.5",
+                  "whitespace-nowrap rounded-full px-2 py-1 text-xs font-medium transition-colors md:px-2 md:text-[13px] lg:px-3.5 lg:text-sm",
                   active
                     ? "bg-teal-50 text-teal-700"
                     : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
