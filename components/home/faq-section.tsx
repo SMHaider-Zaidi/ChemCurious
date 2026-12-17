@@ -1,5 +1,3 @@
-import Link from "next/link"
-import { ArrowRight } from "lucide-react"
 import { FloatingChemIcons, type FloatingItem } from "./chem-icons"
 import { FaqAccordion } from "./faq-accordion"
 import { FAQ_ITEMS } from "./faq-data"
@@ -54,11 +52,7 @@ export function FaqSection() {
         <FaqAccordion items={FAQ_ITEMS} />
 
         <p className="mt-10 text-center text-sm text-slate-600">
-          Built for students, educators &amp; enthusiasts — carrying forward a legacy of inspiring chemistry education.{" "}
-          <Link href="/about" className="group inline-flex items-center gap-1 font-semibold text-primary hover:underline">
-            Read our story
-            <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" aria-hidden />
-          </Link>
+          Built for students, educators &amp; enthusiasts — carrying forward a legacy of inspiring chemistry education.
         </p>
       </div>
 

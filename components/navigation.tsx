@@ -18,7 +18,6 @@ import { User, LogOut, Menu, LogIn } from "lucide-react";
 
 const NAV_LINKS = [
   { href: "/", label: "Home" },
-  { href: "/about", label: "About us" },
   { href: "/molecules", label: "3D Molecules" },
   { href: "/periodic", label: "Periodic Table", aliases: ["/periodic-table"] },
   { href: "/reactions", label: "Reactions" },

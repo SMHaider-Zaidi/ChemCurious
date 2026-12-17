@@ -85,13 +85,8 @@ export function Footer() {
 
           {/* Platform & Dedication */}
           <div className="space-y-3">
-            <h4 className="font-serif font-bold text-sm tracking-wide text-foreground">Community & Tribute</h4>
+            <h4 className="font-serif font-bold text-sm tracking-wide text-foreground">Community &amp; Access</h4>
             <ul className="space-y-2 text-sm text-slate-600">
-              <li>
-                <Link href="/about" className="hover:text-primary transition-colors flex items-center gap-1">
-                  About Us &amp; Tribute
-                </Link>
-              </li>
               <li>
                 <Link href="/auth" className="hover:text-primary transition-colors">
                   Student Sign In
@@ -114,10 +109,6 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-slate-200/80 pt-6 text-xs text-slate-500 sm:flex-row">
           <div className="flex items-center gap-4">
-            <Link href="/about" className="hover:underline">
-              Legacy
-            </Link>
-            <span>•</span>
             <Link href="/molecules" className="hover:underline">
               3D Library
             </Link>
